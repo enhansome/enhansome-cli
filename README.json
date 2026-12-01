@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "ora",
-            "stars": 9778,
+            "stars": 9779,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:59.841Z"
@@ -88,7 +88,7 @@
             "open_issues": 1,
             "owner": "chalk",
             "repo": "chalk",
-            "stars": 23343,
+            "stars": 23344,
             "topics": [
               "ansi",
               "ansi-escape-codes",
@@ -579,7 +579,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "clipboardy",
-            "stars": 1981,
+            "stars": 1980,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:59.841Z"
@@ -673,11 +673,11 @@
             "id": 13807606,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-24T12:49:22Z",
+            "last_commit": "2026-12-01T05:07:35Z",
             "open_issues": 342,
             "owner": "junegunn",
             "repo": "fzf",
-            "stars": 84649,
+            "stars": 84685,
             "topics": [
               "bash",
               "cli",
@@ -705,11 +705,11 @@
             "id": 130464961,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T17:17:03Z",
-            "open_issues": 564,
+            "last_commit": "2026-11-30T19:55:40Z",
+            "open_issues": 568,
             "owner": "sharkdp",
             "repo": "bat",
-            "stars": 61613,
+            "stars": 61647,
             "topics": [
               "cli",
               "command-line",
@@ -735,11 +735,11 @@
             "id": 90793418,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T05:36:44Z",
+            "last_commit": "2026-11-30T17:42:36Z",
             "open_issues": 201,
             "owner": "sharkdp",
             "repo": "fd",
-            "stars": 45289,
+            "stars": 45308,
             "topics": [
               "cli",
               "command-line",
@@ -766,11 +766,11 @@
             "id": 245166720,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:36:07Z",
-            "open_issues": 168,
+            "last_commit": "2026-11-30T05:37:14Z",
+            "open_issues": 167,
             "owner": "ajeetdsouza",
             "repo": "zoxide",
-            "stars": 40862,
+            "stars": 40894,
             "topics": [
               "autojump",
               "bash",
@@ -809,10 +809,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-01T03:02:36Z",
-            "open_issues": 85,
+            "open_issues": 87,
             "owner": "sharkdp",
             "repo": "hyperfine",
-            "stars": 29409,
+            "stars": 29423,
             "topics": [
               "benchmark",
               "cli",
@@ -836,11 +836,11 @@
             "id": 219616873,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-25T15:21:06Z",
-            "open_issues": 275,
+            "last_commit": "2026-12-01T08:15:53Z",
+            "open_issues": 272,
             "owner": "charmbracelet",
             "repo": "glow",
-            "stars": 28251,
+            "stars": 28275,
             "topics": [
               "cli",
               "excitement",
@@ -866,7 +866,7 @@
             "open_issues": 497,
             "owner": "eza-community",
             "repo": "eza",
-            "stars": 24140,
+            "stars": 24165,
             "topics": [
               "color",
               "command-line",
@@ -925,7 +925,7 @@
             "open_issues": 12,
             "owner": "antonmedv",
             "repo": "fx",
-            "stars": 20725,
+            "stars": 20726,
             "topics": [
               "cli",
               "command-line",
@@ -951,7 +951,7 @@
             "open_issues": 59,
             "owner": "tomnomnom",
             "repo": "gron",
-            "stars": 14539,
+            "stars": 14540,
             "topics": [
               "cli",
               "json"
@@ -972,10 +972,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-02-04T18:00:26Z",
-            "open_issues": 19,
+            "open_issues": 20,
             "owner": "ekzhang",
             "repo": "bore",
-            "stars": 11643,
+            "stars": 11647,
             "topics": [
               "cli",
               "localhost",
@@ -1026,7 +1026,7 @@
             "open_issues": 4,
             "owner": "peco",
             "repo": "peco",
-            "stars": 7912,
+            "stars": 7914,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:59.841Z"
@@ -1044,10 +1044,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:12:37Z",
-            "open_issues": 42,
+            "open_issues": 43,
             "owner": "watchexec",
             "repo": "watchexec",
-            "stars": 7370,
+            "stars": 7378,
             "topics": [
               "command-line",
               "developer-tools",
@@ -1102,7 +1102,7 @@
             "open_issues": 1,
             "owner": "Byron",
             "repo": "dua-cli",
-            "stars": 6514,
+            "stars": 6527,
             "topics": [
               "cleaner",
               "disk",
@@ -1135,7 +1135,7 @@
             "open_issues": 9,
             "owner": "reorx",
             "repo": "httpstat",
-            "stars": 6223,
+            "stars": 6222,
             "topics": [
               "cli",
               "curl",
@@ -1162,7 +1162,7 @@
             "open_issues": 32,
             "owner": "ynqa",
             "repo": "jnv",
-            "stars": 6142,
+            "stars": 6141,
             "topics": [
               "autocomplete",
               "cli",
@@ -1193,7 +1193,7 @@
             "open_issues": 312,
             "owner": "hishamhm",
             "repo": "htop",
-            "stars": 5884,
+            "stars": 5883,
             "topics": [
               "c",
               "console",
@@ -1227,7 +1227,7 @@
             "open_issues": 83,
             "owner": "jnsahaj",
             "repo": "lumen",
-            "stars": 2930,
+            "stars": 2928,
             "topics": [
               "cli",
               "commit",
@@ -1297,7 +1297,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "clipboard-cli",
-            "stars": 511,
+            "stars": 510,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:59.841Z"
@@ -1349,7 +1349,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:02:08.652Z",
+    "last_updated": "2026-12-01T08:29:28.936Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for building immersive CLI experiences.",
